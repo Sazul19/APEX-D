@@ -1,0 +1,22 @@
+# Sensitive files - DO NOT COMMIT
+*.pwd
+*.ora
+*.conf
+*.key
+tnsnames.ora
+sqlnet.ora
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.trc
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
